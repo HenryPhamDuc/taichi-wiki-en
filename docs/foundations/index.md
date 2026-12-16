@@ -1,9 +1,8 @@
-# 🌱 Foundations
+# Taichi Wiki EN foundations — moved to TaichiKB
 
-This section contains **3 articles** on Foundations.
+This section has moved to the [Taichi Knowledge Base](https://taichikb.github.io/en/articles/).
 
-- [phan-1-triet-ly](phan-1-triet-ly.md)
-- [Tai Chi Chuan](tai-chi-chuan.md)
-- [Taichi Knowledge Base](taichi-knowledge-base.md)
-
-[← Back to homepage](../index.md)
+<meta http-equiv="refresh" content="0; url=https://taichikb.github.io/en/articles/">
+<link rel="canonical" href="https://taichikb.github.io/en/articles/">
+<meta name="robots" content="noindex">
+<script>location.replace("https://taichikb.github.io/en/articles/");</script>

@@ -1,8 +1,8 @@
-# 🌊 Forms & Applications
+# Taichi Wiki EN forms — moved to TaichiKB
 
-This section contains **2 articles** on Forms.
+This section has moved to the [Taichi Knowledge Base](https://taichikb.github.io/en/articles/).
 
-- [Thái Cực Quyền 24 thức — Nền tảng cho người mới](chuong-4-24-thuc.md)
-- [Lan Que Wei (Lame Stork)](lan-que-wei-lame-stork.md)
-
-[← Back to homepage](../index.md)
+<meta http-equiv="refresh" content="0; url=https://taichikb.github.io/en/articles/">
+<link rel="canonical" href="https://taichikb.github.io/en/articles/">
+<meta name="robots" content="noindex">
+<script>location.replace("https://taichikb.github.io/en/articles/");</script>

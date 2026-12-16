@@ -1,33 +1,8 @@
-# 🎯 Ten Essentials
+# Taichi Wiki EN essentials — moved to TaichiKB
 
-This section contains **27 articles** on Essentials.
+This section has moved to the [Taichi Knowledge Base](https://taichikb.github.io/en/articles/).
 
-- [30-Day Practice Calendar — Printable (Duplicated Twice) / Lịch Tập 30 Ngày — In Được (Lặp 2 Lần)](30-day-practice-calendar-printable-duplicated-twice-lich-tap-30-ngay-in-duoc-lap.md)
-- [Appendix B — Master Cue Card](appendix-b-master-cue-card.md)
-- [Appendix C — 30-Day Practice Calendar](appendix-c-30-day-practice-calendar.md)
-- [Chen Jian Zhui Zhou (Sinking Shoulders)](chen-jian-zhui-zhou-sinking-shoulders.md)
-- [chinh-khi-ton-noi](chinh-khi-ton-noi.md)
-- [Tinh thần và thiền định trong Thái Cực](chuong-12-tinh-than.md)
-- [Thiền trong Thái Cực Quyền](chuong-13-thien.md)
-- [Nguyên lý cơ bản và 10 yếu quyết](chuong-2-nguyen-ly.md)
-- [Tâm lý và tinh thần trong tập luyện](chuong-8-tam-ly.md)
-- [chuyen-khi-chi-nhu](chuyen-khi-chi-nhu.md)
-- [🏁 END OF MANUAL / HẾT CẨM NANG](end-of-manual-het-cam-nang.md)
-- [Han Xiong Ba Bei (Chest-Back)](han-xiong-ba-bei-chest-back.md)
-- [How to Use the 5 Tiers / Cách Dùng 5 Tầng](how-to-use-the-5-tiers-cach-dung-5-tang.md)
-- [khi-tram-dan-dien-sau](khi-tram-dan-dien-sau.md)
-- [Master Cue Card — Printable (Duplicated Twice) / Thẻ Câu Nhắc Tổng — In Được (Lặp 2 Lần)](master-cue-card-printable-duplicated-twice-the-cau-nhac-tong-in-duoc-lap-2-lan.md)
-- [menh-mon-hoa](menh-mon-hoa.md)
-- [Qi Chen Dan Tian (Qi Sinks)](qi-chen-dan-tian-qi-sinks.md)
-- [tcq-am-duong](tcq-am-duong.md)
-- [tcq-dong-tinh](tcq-dong-tinh.md)
-- [tcq-trung-hoa](tcq-trung-hoa.md)
-- [Ten Essentials of Tai Chi Chuan](ten-essentials-of-tai-chi-chuan.md)
-- [The 5 Color Tiers / 5 Tầng Màu](the-5-color-tiers-5-tang-mau.md)
-- [🌟 THE TAICHI VOW / LỜi Thề Thái Cực](the-taichi-vow-loi-the-thai-cuc.md)
-- [troi-dat-bat-nhan](troi-dat-bat-nhan.md)
-- [tu-oai-nghi](tu-oai-nghi.md)
-- [Xu Ling Ding Jin (Empty Spirit)](xu-ling-ding-jin-empty-spirit.md)
-- [Yi Yong Bu Yong Li (Intention Not Force)](yi-yong-bu-yong-li-intention-not-force.md)
-
-[← Back to homepage](../index.md)
+<meta http-equiv="refresh" content="0; url=https://taichikb.github.io/en/articles/">
+<link rel="canonical" href="https://taichikb.github.io/en/articles/">
+<meta name="robots" content="noindex">
+<script>location.replace("https://taichikb.github.io/en/articles/");</script>
